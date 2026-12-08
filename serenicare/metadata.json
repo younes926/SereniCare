@@ -1,0 +1,6 @@
+{
+  "name": "SereniCare",
+  "description": "Plateforme SaaS familiale pour le suivi des seniors, des médicaments, des rendez-vous médicaux, des documents et des aidants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
